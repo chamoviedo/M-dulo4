@@ -3,25 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="../Favicon/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="Favicon/favicon.ico" type="image/x-icon">
     <title> Estudos de iframe </title>
     <style>
-        iframe {
-            width: 400;
-            height: 400;
-            border: 1px dashed black;
-            
+        * {
+            padding: 0%;
+            margin: 0%;
+        }
+        body {
+            background-color: rgb(238, 227, 227);
+            font-family: Arial, Helvetica, sans-serif;
         }
         h1 {
+            border-radius: 10px;
             text-align: center;
+            margin-left: 30px;
+            margin-right: 30px;
+            margin-top:  50px;
+            margin-bottom: 50px;
+            background-color: black;
+            color: white;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+            font-weight: bolder;
+            background-color: gray;
+            margin: 50px 70px;
+            padding: 20px;
+            border-radius: 20px;
+        }
+        h3 {
+            text-align: center;
+            padding: 30px;
+        }
+        iframe {
+            display: block;
+            margin: auto;
+            margin-top: 50px;
+            margin-bottom: 50px;
+        }
+        iframe.principal {
+            height: 500px;
+            width: 800px;
+            border-radius: 20px 0px;
+        }
+        p {
+            text-align: center;
+        }
+        ol.lista {
+            background-color: white;
+            border: 2px solid black;
+            padding:  50px 50px;
+            color: black;
             
         }
-        iframe.principal{
-            width: 80vw;
-            height: 50vh;
-            border: 1px, solid, black;
-            border-radius: 15px;
+        li {
+            padding: 10px;
         }
+
+
     </style>
 </head>
 <body>
@@ -39,8 +80,19 @@
                 <a href="https://gustavoguanabara.github.io"></a>
             </iframe>
             também é legal !</p>
+            <h2> Trabalhando com listas </h2>
+            <p>
+                <ol class="lista" type="I">
+                    <li><a href="novo002.html" target="quadro"> Página principal</a></li>
+                    <li><a href="ifram002.html" target="quadro">Primeira página</a></li>
+                    <li><a href="iframe003.html" target="quadro">Seguda página</a></li>
+                    <li><a href="iframe004.html" target="quadro"> terceira página</a></li>
+                    <li><a href="iframe006.html" target="quadro"> Ultima página</a></li>
+                    
+                </ol>
+            </p>
 
-            <p> Iframe é um quedro em linha para  aprentar um conteúdo.</p>
-            <p style="text-align: center;"> <iframe src="novo002.html" frameborder class="principal"></iframe> </p>
+             <h3>Iframe é um quedro em linha para  aprentar um conteúdo.</h3>
+            <p style="text-align: center;"> <iframe src="novo002.html" frameborder class="principal" name="quadro"></iframe> </p>
 </body>
 </html>
